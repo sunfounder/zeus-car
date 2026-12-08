@@ -45,10 +45,6 @@ Este proyecto integra las funciones de Seguimiento de Línea, Seguimiento de Obj
 
 #. Abre el archivo ``18_app_control_plus.ino`` en la ruta ``zeus-car-main\examples\18_app_control_plus``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/b67e7245-369b-4218-b12c-d73f95ac3b22/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Una vez que el código se haya cargado correctamente, vuelve a conectar la ESP32-CAM y desliza el interruptor de encendido a la posición ON para iniciar el Zeus Car.
 
     .. image:: img/plug_esp32_cam.jpg

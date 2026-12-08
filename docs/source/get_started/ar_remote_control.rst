@@ -39,10 +39,6 @@ En este proyecto, aprenderás a controlar el Zeus Car con el control remoto.
 
 #. Abre el archivo ``5_remote_control.ino`` en la ruta ``zeus-car-main\examples\5_remote_control``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/8e74cf1b-9100-4e4d-ab63-f21ae40232a5/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Una vez que el código se haya cargado correctamente, enciende el interruptor de alimentación para iniciar el Zeus Car.
 
 #. Luego, usa los números 1~9 en el control remoto para mover el coche en 8 direcciones.

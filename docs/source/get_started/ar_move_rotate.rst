@@ -27,10 +27,6 @@ En este proyecto, el Zeus Car puede aumentar los parámetros de rotación para g
 
 #. Abre el archivo ``3_rotate_and_move.ino`` en la ruta ``zeus-car-main\examples\3_rotate_and_move``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/bf0dfe1b-18c1-4a45-bd38-a9a8e671d66a/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Una vez que el código se haya cargado correctamente, desliza el interruptor de encendido a la posición ON para iniciar el Zeus Car.  
    Primero, el Zeus Car girará a la izquierda y luego a la derecha para regresar a su posición original. Luego, comenzará a moverse en un arco hacia afuera, con un ángulo de giro que disminuirá progresivamente hasta que finalmente gire sobre su propio eje.
 

@@ -29,10 +29,6 @@ Si ignoramos la fricción con el suelo y las tolerancias estructurales, su traye
 
 #. Abre el archivo ``2_omni_move.ino`` ubicado en la ruta ``zeus-car-main\examples\2_omni_move``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/2425f280-5bd4-4e49-bb2e-220d1f4f867b/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Selecciona la placa y el puerto correctos, luego haz clic en el botón **Upload**.
 
     .. note::

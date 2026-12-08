@@ -38,10 +38,6 @@ En este proyecto, se utilizarán los mismos dos módulos de evitación de obstá
 
 #. Abre el archivo ``12_follow.ino`` en la ruta ``zeus-car-main\examples\12_follow``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/3fd83bdc-5457-4532-9da1-126fb7092a11/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 
 #. Una vez que el código se haya cargado correctamente, desliza el interruptor de encendido a la posición ON para iniciar el Zeus Car.
 

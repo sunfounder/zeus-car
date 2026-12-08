@@ -27,10 +27,6 @@ En este proyecto, aprenderás a leer la distancia detectada por el módulo ultra
 
 #. Abre el archivo ``10_ultrasonic.ino`` en la ruta ``zeus-car-main\examples\10_ultrasonic``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/b3c702d7-2d4e-48fe-8d8d-7d20f70c9e45/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Una vez que el código se haya cargado correctamente, enciende el interruptor de alimentación para iniciar el Zeus Car.
 
     .. note::

@@ -38,10 +38,6 @@ Pero hay dos puntos a tener en cuenta:
 
 #. Abre el archivo ``14_line_track.ino`` en la ruta ``zeus-car-main\examples\14_line_track``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/f1bfb9ad-8bfa-417e-a4c0-10dbdcdc4298/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Una vez que el código se haya cargado correctamente, desliza el interruptor de encendido a la posición ON para iniciar el Zeus Car.
 
 #. A continuación, tu Zeus Car se moverá siguiendo la línea. Si se desvía, es posible que necesites recalibrar el :ref:`ar_grayscale` o reducir su velocidad.

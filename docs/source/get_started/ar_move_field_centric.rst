@@ -28,10 +28,6 @@ Mientras controlas el movimiento del Zeus Car con el control remoto, si es desvi
 
 #. Abre el archivo ``8_move_field_centric.ino`` en la ruta ``zeus-car-main\examples\8_move_field_centric``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/a0ac96b3-47a9-4eab-8d8a-d1ca16c7fcda/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Una vez que el código se haya cargado correctamente, desliza el interruptor de encendido a la posición ON para iniciar el Zeus Car.
 
 #. Luego, usa los números del 1 al 9 en el control remoto para mover el Zeus Car en 8 direcciones. Una vez que presiones una tecla, el Zeus Car seguirá moviéndose hasta que presiones |ir_power| o la tecla número 5.

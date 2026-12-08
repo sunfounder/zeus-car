@@ -31,10 +31,6 @@ Deberás establecer una dirección de referencia, y sin importar cómo lo gires,
 
 #. Abre el archivo ``7_compass.ino`` en la ruta ``zeus-car-main\examples\7_compass``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/672af146-1b45-46f6-b1d9-8ad9ecdcf8c0/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Una vez que el código se haya cargado correctamente, desliza el interruptor de encendido a la posición ON para iniciar el Zeus Car.
 
 

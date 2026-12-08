@@ -37,10 +37,6 @@ En este proyecto, intentaremos controlar el movimiento y la dirección del Zeus 
 
 #. Abre el archivo ``17_app_control.ino`` en la ruta ``zeus-car-main\examples\17_app_control``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/5d65d2b4-5ed7-4d21-ba3b-02529ee8dd6c/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Una vez que el código se haya cargado correctamente, puedes volver a conectar la ESP32-CAM y mover el interruptor de encendido a la posición ON para iniciar el Zeus Car.
 
     .. image:: img/plug_esp32_cam.jpg

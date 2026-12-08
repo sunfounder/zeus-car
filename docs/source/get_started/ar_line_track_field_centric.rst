@@ -40,10 +40,6 @@ El resultado experimental es casi el mismo que en :ref:`ar_line_track`, sin emba
 
 #. Abre el archivo ``15_line_track_field_centric.ino`` en la ruta ``zeus-car-main\examples\15_line_track_field_centric``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/6b6734cb-38c9-4a5b-81b7-3decced20326/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Una vez que el código se haya cargado correctamente, desliza el interruptor de encendido a la posición ON para iniciar el Zeus Car.
 
 

@@ -29,10 +29,6 @@ En este proyecto, aprenderás a leer y calibrar el Módulo Omni Grayscale en la 
 
 #. Abre el archivo ``13_hc165_and_grayscale.ino`` en la ruta ``zeus-car-main\examples\13_hc165_and_grayscale``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/1c34354c-dd61-4e86-9b99-eccc93e9293f/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Una vez que el código se haya cargado correctamente, desliza el interruptor de encendido a la posición ON para iniciar el Zeus Car.
 
     .. note::

@@ -39,10 +39,6 @@ En este proyecto, podrás utilizar el control remoto para gestionar las tiras de
 
 #. Abre el archivo ``6_car_light.ino`` en la ruta ``zeus-car-main\examples\6_car_light``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/79b6c0e5-a788-4d67-bb44-7e7122c521ab/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Una vez que el código se haya cargado correctamente, desliza el interruptor de encendido a la posición ON para iniciar el Zeus Car.
 
 #. Ahora puedes usar los números del 1 al 9 en el control remoto para encender las luces del coche en diferentes colores. Presiona 0 para apagarlas y presiona |ir_return| para que el coche realice un ciclo de colores. Las teclas del 1 al 9 corresponden a los siguientes colores: rojo, naranja, amarillo, verde, cian, azul, morado, rosa y blanco.

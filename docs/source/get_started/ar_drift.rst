@@ -29,10 +29,6 @@ En este proyecto, aprenderás a hacer que el Zeus Car derrape.
 
 #. Abre el archivo ``4_drift.ino`` en la ruta ``zeus-car-main\examples\4_drift``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/9ca66dad-7258-4868-a8a4-3bd512bacd72/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Una vez que el código se haya cargado correctamente, desliza el interruptor de encendido a la posición ON para iniciar el Zeus Car.
 #. Ahora, el Zeus Car avanzará durante 0.5 segundos, luego derrapará 90 grados hacia la izquierda y repetirá el proceso. Puedes intentar cambiar el valor 45 (``rot``) por otro número o un número negativo para observar cómo cambian el ángulo y la dirección del derrape.
 
