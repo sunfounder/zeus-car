@@ -38,10 +38,6 @@ In questo progetto, la Zeus Car avanzerà automaticamente, mentre due moduli di 
 
 #. Apri il file ``11_obstacle_avoid.ino`` nel percorso ``zeus-car-main\examples\11_obstacle_avoid``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/520af1d6-4ef2-4804-a4a9-f6aa92985258/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Dopo aver caricato con successo il codice, sposta l'interruttore di alimentazione su ON per avviare la Zeus Car.
 
     * La Zeus Car avanzerà.

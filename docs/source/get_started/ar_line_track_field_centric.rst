@@ -42,10 +42,6 @@ Il risultato sperimentale è molto simile a quello descritto in :ref:`ar_line_tr
 
 #. Apri il file ``15_line_track_field_centric.ino`` nel percorso ``zeus-car-main\examples\15_line_track_field_centric``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/6b6734cb-38c9-4a5b-81b7-3decced20326/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Dopo aver caricato con successo il codice, sposta l'interruttore di alimentazione su ON per avviare la Zeus Car.
 
 #. A questo punto, la Zeus Car seguirà la linea tracciata mantenendo sempre la stessa direzione di marcia. Se l’auto esce dalla linea, potrebbe essere necessario ricalibrare il modulo :ref:`ar_grayscale` o ridurre la velocità.

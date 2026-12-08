@@ -39,10 +39,6 @@ Tuttavia, ci sono due aspetti importanti da considerare:
 
 #. Apri il file ``14_line_track.ino`` nel percorso ``zeus-car-main\examples\14_line_track``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/f1bfb9ad-8bfa-417e-a4c0-10dbdcdc4298/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Dopo aver caricato con successo il codice, sposta l'interruttore di alimentazione su ON per avviare la Zeus Car.
 
 

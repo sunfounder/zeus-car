@@ -27,10 +27,6 @@ In questo progetto imparerai a leggere la distanza rilevata dal modulo ultrasoni
 
 #. Apri il file ``10_ultrasonic.ino`` nel percorso ``zeus-car-main\examples\10_ultrasonic``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/b3c702d7-2d4e-48fe-8d8d-7d20f70c9e45/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Dopo aver caricato con successo il codice, sposta l'interruttore di alimentazione su ON per avviare la Zeus Car.
 
     .. note::

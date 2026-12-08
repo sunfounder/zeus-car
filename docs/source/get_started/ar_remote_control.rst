@@ -40,10 +40,6 @@ In questo progetto, imparerai a controllare la Zeus Car utilizzando il telecoman
 
 #. Apri il file ``5_remote_control.ino`` nel percorso ``zeus-car-main\examples\5_remote_control``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/8e74cf1b-9100-4e4d-ab63-f21ae40232a5/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Dopo aver caricato con successo il codice, sposta l'interruttore di alimentazione su ON per avviare la Zeus Car.
 
 #. Ora puoi utilizzare i tasti numerici da 1 a 9 sul telecomando per controllare l’auto in 8 direzioni.

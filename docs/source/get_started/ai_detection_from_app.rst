@@ -31,10 +31,6 @@ Ora vediamo come utilizzare l'APP in modo semplice.
 
 #. Apri il file ``16_ai_detection_from_app.ino`` nella cartella ``zeus-car-main\examples\16_ai_detection_from_app``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/c14c46e7-2e43-4b31-b7e6-b7718e501e96/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Dopo aver caricato con successo il codice, ricollega l'ESP32-CAM e sposta l'interruttore di alimentazione su **ON** per avviare Zeus Car.
 
     .. image:: img/plug_esp32_cam.jpg

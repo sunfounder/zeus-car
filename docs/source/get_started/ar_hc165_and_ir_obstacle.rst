@@ -28,10 +28,6 @@ In questo progetto, imparerai a utilizzare i moduli di evitamento ostacoli a inf
 
 #. Apri il file ``9_hc165_and_ir_obstacle.ino`` nel percorso ``zeus-car-main\examples\9_hc165_and_ir_obstacle``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/3486be01-6b0e-4e84-86f6-9bdadafa1f48/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Dopo aver caricato con successo il codice, sposta l'interruttore di alimentazione su ON per avviare la Zeus Car.
 
     .. note::

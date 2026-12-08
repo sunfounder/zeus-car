@@ -39,10 +39,6 @@ In questo progetto, potrai utilizzare il telecomando per controllare le strisce 
 
 #. Apri il file ``6_car_light.ino`` nel percorso ``zeus-car-main\examples\6_car_light``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/79b6c0e5-a788-4d67-bb44-7e7122c521ab/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Dopo aver caricato con successo il codice, sposta l'interruttore di alimentazione su ON per avviare la Zeus Car.
 
 #. Ora puoi utilizzare i tasti numerici da 1 a 9 sul telecomando per cambiare il colore delle luci dell’auto, premere il tasto 0 per spegnerle e premere |ir_return| per avviare un ciclo di colori. I tasti da 1 a 9 corrispondono ai seguenti colori: rosso, arancione, giallo, verde, ciano, blu, viola, rosa e bianco.

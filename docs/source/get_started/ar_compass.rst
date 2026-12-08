@@ -31,10 +31,6 @@ Dovrai impostare una direzione di riferimento e, indipendentemente da come la gi
 
 #. Apri il file ``7_compass.ino`` nel percorso ``zeus-car-main\examples\7_compass``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/672af146-1b45-46f6-b1d9-8ad9ecdcf8c0/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Dopo aver caricato con successo il codice, sposta l'interruttore di alimentazione su ON per avviare la Zeus Car.
 
 #. Per prima cosa, calibriamo il modulo qmc6310.

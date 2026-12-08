@@ -28,10 +28,6 @@ In questo progetto, la Zeus Car può includere parametri di rotazione per esegui
 
 #. Apri il file ``3_rotate_and_move.ino`` nel percorso ``zeus-car-main\examples\3_rotate_and_move``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/bf0dfe1b-18c1-4a45-bd38-a9a8e671d66a/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Dopo aver caricato con successo il codice, sposta l'interruttore di alimentazione su ON per avviare la Zeus Car. L’auto ruoterà prima a sinistra, poi a destra per tornare alla posizione originale. Successivamente, inizierà a muoversi lentamente lungo un arco verso l’esterno, con un angolo di sterzata che diminuirà progressivamente fino a quando non inizierà a ruotare su sé stessa.
 
 

@@ -39,10 +39,6 @@ In questo progetto, utilizzeremo gli stessi due moduli di evitamento ostacoli e 
 
 #. Apri il file ``12_follow.ino`` nel percorso ``zeus-car-main\examples\12_follow``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/3fd83bdc-5457-4532-9da1-126fb7092a11/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Dopo aver caricato con successo il codice, sposta l'interruttore di alimentazione su ON per avviare la Zeus Car.
 
 
