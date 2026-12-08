@@ -85,7 +85,7 @@ void AiCamera::begin(const char *ssid, const char *password, const char *wifiMod
  *
  * @param func  callback function pointer
  */
-void AiCamera::setOnReceived(void (*func)(char *, char *)) { __on_receive__ = func; }
+void AiCamera::setOnReceived(void (*func)()) { __on_receive__ = func; }
 
 /**
  * @brief Receive and process serial port data in a loop

@@ -112,7 +112,7 @@ public:
 
   AiCamera(const char *name, const char *type);
   void begin(const char *ssid, const char *password, const char *wifiMode, const char *wsPort);
-  void setOnReceived(void (*func)(char *, char *));
+  void setOnReceived(void (*func)());
 
   void set_command_timeout(uint32_t _timeout);
   void readInto(char *buffer);
