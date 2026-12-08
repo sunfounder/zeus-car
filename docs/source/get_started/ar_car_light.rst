@@ -40,10 +40,6 @@ In this project, you will be able to use the remote control to control the RGB l
 
 #. Open the ``6_car_light.ino`` file under the path of ``zeus-car-main\examples\6_car_light``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/79b6c0e5-a788-4d67-bb44-7e7122c521ab/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. After the code is uploaded successfully, slide the power switch to ON to start the Zeus Car.
 
 #. Now you can use the numbers 1 to 9 on the remote control to control the car to light up different colors, press 0 to turn off, press |ir_return| to let the car perform a color cycle. Key 1 to 9 corresponding to the color is: red, orange, yellow, green, cyan, blue, purple, pink, white. 

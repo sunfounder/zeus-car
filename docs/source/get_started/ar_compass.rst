@@ -32,10 +32,6 @@ You will need to set a heading direction for it, and then no matter how you turn
 
 #. Open the ``7_compass.ino`` file under the path of ``zeus-car-main\examples\7_compass``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/672af146-1b45-46f6-b1d9-8ad9ecdcf8c0/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. After the code is uploaded successfully, slide the power switch to ON to start the Zeus Car.
 
 #. First let's calibrate the qmc6310 module.
