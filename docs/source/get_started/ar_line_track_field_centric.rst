@@ -32,10 +32,6 @@
 
 #. ``zeus-car-main\examples\15_line_track_field_centric`` のパスの下にある ``15_line_track_field_centric.ino`` ファイルを開きます。
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/6b6734cb-38c9-4a5b-81b7-3decced20326/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. コードが正常にアップロードされたら、電源スイッチをONにしてZeus Carを起動します。
 
 #. 次に、Zeus Carは線に沿って移動しますが、その頭部は一つの方向を向き続けます。Zeus Carが線から外れてしまう場合は、 :ref:`ar_grayscale` を再校正するか、スピードを下げる必要があるかもしれません。

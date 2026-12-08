@@ -29,10 +29,6 @@
 
 #. ``zeus-car-main\examples\4_drift`` のパスの下にある ``4_drift.ino`` ファイルを開きます。
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/9ca66dad-7258-4868-a8a4-3bd512bacd72/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. コードが正常にアップロードされた後、電源スイッチをONにしてZeus Carを起動します。
 #. Zeus Carは0.5秒間前進し、その後90度左にドリフトします。45(rot)を別の値や負の数に変更して、ドリフトの角度と方向がどのように変わるかを試してみてください。
 

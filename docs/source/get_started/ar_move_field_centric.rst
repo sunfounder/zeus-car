@@ -28,10 +28,6 @@
 
 #. ``zeus-car-main\examples\8_move_field_centric`` のパスから ``8_move_field_centric.ino`` ファイルを開きます。
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/a0ac96b3-47a9-4eab-8d8a-d1ca16c7fcda/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. コードが正常にアップロードされたら、電源スイッチをONにしてZeus Carを起動します。
 
 #. その後、リモートコントロールの数字1〜9を使用して、車を8つの方向に制御します。キーを押した後、Zeus Carは |ir_power| または数字キー5を押すまで移動し続けます。

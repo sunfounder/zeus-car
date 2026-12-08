@@ -39,10 +39,6 @@
 
 #. ``zeus-car-main\examples\5_remote_control`` のパスの下にある ``5_remote_control.ino`` ファイルを開きます。
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/8e74cf1b-9100-4e4d-ab63-f21ae40232a5/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. コードが正常にアップロードされた後、電源スイッチをONにしてZeus Carを起動します。
 
 #. 次に、リモートコントロールの1〜9の数字を使用して、車を8つの方向に制御します。

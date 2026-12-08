@@ -29,10 +29,6 @@
 
 #. ``zeus-car-main\examples\13_hc165_and_grayscale`` のパスから ``13_hc165_and_grayscale.ino`` ファイルを開きます。
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/1c34354c-dd61-4e86-9b99-eccc93e9293f/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. コードのアップロードが成功したら、電源スイッチをONにしてZeus Carを起動します。
 
     .. note::

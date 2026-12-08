@@ -40,10 +40,6 @@
 
 #. ``zeus-car-main\examples\1_basic_move`` のパスの下にある ``1_basic_move.ino`` ファイルを開きます。
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/cedd4eb2-3283-48ae-8851-c932eb2098ea/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. ここからボードとポートをすぐに選択できます。
 
     .. image:: img/ar_board.png

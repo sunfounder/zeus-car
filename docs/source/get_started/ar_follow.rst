@@ -38,10 +38,6 @@
 
 #. ``zeus-car-main\examples\12_follow`` のパスから ``12_follow.ino`` ファイルを開きます。
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/3fd83bdc-5457-4532-9da1-126fb7092a11/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. コードのアップロードが成功したら、電源スイッチをONにしてZeus Carを起動します。
 
 #. この設定では、Zeus Carは前方に何もない場合は動きません。しかし、20cmの距離で前方に立つと、車はあなたについてきます。

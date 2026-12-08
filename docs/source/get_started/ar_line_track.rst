@@ -39,10 +39,6 @@
 
 #. ``zeus-car-main\examples\14_line_track`` のパスの下にある ``14_line_track.ino`` ファイルを開きます。
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/f1bfb9ad-8bfa-417e-a4c0-10dbdcdc4298/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. コードが正常にアップロードされたら、電源スイッチをONにしてZeus Carを起動します。
 
 #. 次に、Zeus Carは線に沿って移動します。Zeus Carが線から外れてしまう場合は、 :ref:`ar_grayscale` を再校正するか、スピードを下げる必要があるかもしれません。

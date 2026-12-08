@@ -31,10 +31,6 @@
 
 #. ``zeus-car-main\examples\7_compass`` のパスから ``7_compass.ino`` ファイルを開きます。
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/672af146-1b45-46f6-b1d9-8ad9ecdcf8c0/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. コードが正常にアップロードされたら、電源スイッチをONにしてZeus Carを起動します。
 
 #. まず、qmc6310モジュールをキャリブレートしましょう。

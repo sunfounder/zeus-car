@@ -27,10 +27,6 @@
 
 #. ``zeus-car-main\examples\9_hc165_and_ir_obstacle`` のパスから ``9_hc165_and_ir_obstacle.ino`` ファイルを開きます。
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/3486be01-6b0e-4e84-86f6-9bdadafa1f48/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. コードが正常にアップロードされたら、電源スイッチをONにしてZeus Carを起動します。
 
     .. note::

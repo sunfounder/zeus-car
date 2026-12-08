@@ -41,10 +41,6 @@
 
 #. ``zeus-car-main\examples\18_app_control_plus`` のパスの下で ``18_app_control_plus.ino`` ファイルを開きます。
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/b67e7245-369b-4218-b12c-d73f95ac3b22/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. コードが正常にアップロードされた後、ESP32-CAMを挿し、その後電源スイッチをONにスライドしてZeus Carを起動することができます。
 
     .. image:: img/plug_esp32_cam.jpg

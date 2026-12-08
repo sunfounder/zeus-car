@@ -31,10 +31,6 @@ SunFounder Controllerは、ユーザーがロボットやIoTプラットフォ�
 
 #. ``zeus-car-main\examples\16_ai_detection_from_app`` のパスの下で ``16_ai_detection_from_app.ino`` ファイルを開きます。
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/c14c46e7-2e43-4b31-b7e6-b7718e501e96/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. コードが正常にアップロードされた後、ESP32-CAMを挿し、その後電源スイッチをONにスライドしてZeus Carを起動することができます。
 
     .. image:: img/plug_esp32_cam.jpg

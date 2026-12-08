@@ -27,10 +27,6 @@
 
 #. ``zeus-car-main\examples\3_rotate_and_move`` のパスの下にある ``3_rotate_and_move.ino`` ファイルを開きます。
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/bf0dfe1b-18c1-4a45-bd38-a9a8e671d66a/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. コードが正常にアップロードされた後、電源スイッチをONにしてZeus Carを起動します。Zeus Carは左に回転してから右に戻り、元の位置に戻ります。その後、車は外側の弧をゆっくりと回転し、回転角度が徐々に減少して、最終的に自分自身で回転します。
 
 **動作原理は？**

@@ -38,10 +38,6 @@
 
 #. ``zeus-car-main\examples\11_obstacle_avoid`` のパスから ``11_obstacle_avoid.ino`` ファイルを開きます。
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/520af1d6-4ef2-4804-a4a9-f6aa92985258/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. コードが正常にアップロードされたら、電源スイッチをONにしてZeus Carを起動します。
 
     * Zeus車は前進します。
