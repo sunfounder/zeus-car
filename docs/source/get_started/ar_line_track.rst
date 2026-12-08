@@ -38,10 +38,6 @@ Dabei gibt es jedoch zwei Dinge zu beachten:
 
 #. Öffnen Sie die Datei ``14_line_track.ino`` im Pfad ``zeus-car-main\examples\14_line_track``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/f1bfb9ad-8bfa-417e-a4c0-10dbdcdc4298/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Nach erfolgreichem Hochladen des Codes, schieben Sie den Ein-/Ausschalter auf ON, um das Zeus-Auto zu starten.
 
 #. Anschließend wird Ihr Zeus-Auto der Linie folgen. Wenn Ihr Zeus-Auto von der Linie abkommt, könnte dies bedeuten, dass Sie das :ref:`ar_grayscale` neu kalibrieren müssen oder die Geschwindigkeit verringern sollten.

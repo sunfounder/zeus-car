@@ -39,10 +39,6 @@ In diesem Projekt lernen Sie, wie Sie das Zeus-Auto mit der Fernbedienung steuer
 
 #. Öffnen Sie die Datei ``5_remote_control.ino`` im Pfad ``zeus-car-main\examples\5_remote_control``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/8e74cf1b-9100-4e4d-ab63-f21ae40232a5/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Nachdem der Code erfolgreich hochgeladen wurde, schalten Sie den Ein-/Ausschalter auf ON, um das Zeus-Auto zu starten. 
 
 #. Verwenden Sie dann die Zahlen 1~9 auf der Fernbedienung, um das Auto in 8 Richtungen zu steuern. 

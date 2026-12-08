@@ -28,10 +28,6 @@ In diesem Projekt lernen Sie, wie Sie die vom Ultraschallmodul erkannte Entfernu
 
 #. Öffnen Sie die Datei ``10_ultrasonic.ino`` im Pfad ``zeus-car-main\examples\10_ultrasonic``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/b3c702d7-2d4e-48fe-8d8d-7d20f70c9e45/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Nachdem der Code erfolgreich hochgeladen wurde, schieben Sie den Ein-/Ausschalter auf ON, um das Zeus-Auto zu starten.
 
     .. note::

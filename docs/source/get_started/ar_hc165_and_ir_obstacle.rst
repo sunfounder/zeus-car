@@ -27,10 +27,6 @@ In diesem Projekt werden Sie lernen, wie Sie die IR-Hindernisvermeidungsmodule a
 
 #. Öffnen Sie die Datei ``9_hc165_and_ir_obstacle.ino`` im Pfad ``zeus-car-main\examples\9_hc165_and_ir_obstacle``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/3486be01-6b0e-4e84-86f6-9bdadafa1f48/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Nach erfolgreichem Hochladen des Codes, schieben Sie den Ein-/Ausschalter auf ON, um das Zeus-Auto zu starten.
 
     .. note::

@@ -40,10 +40,6 @@ Das experimentelle Ergebnis ähnelt fast dem :ref:`ar_line_track`, jedoch zeigt 
 
 #. Öffnen Sie die Datei ``15_line_track_field_centric.ino`` im Pfad ``zeus-car-main\examples\15_line_track_field_centric``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/6b6734cb-38c9-4a5b-81b7-3decced20326/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Nach erfolgreichem Hochladen des Codes, schieben Sie den Ein-/Ausschalter auf ON, um das Zeus-Auto zu starten.
 
 #. Als Nächstes wird Ihr Zeus-Auto der Linie folgen, allerdings mit seinem Kopf in einer Richtung ausgerichtet. Wenn Ihr Zeus-Auto von der Linie abkommt, könnte dies bedeuten, dass Sie das :ref:`ar_grayscale` neu kalibrieren müssen oder die Geschwindigkeit verringern sollten.

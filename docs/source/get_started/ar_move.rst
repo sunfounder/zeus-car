@@ -40,10 +40,6 @@ In diesem Projekt lernen Sie, wie Sie das Zeus-Auto in alle Richtungen bewegen k
 
 #. Öffnen Sie die Datei ``1_basic_move.ino`` im Pfad ``zeus-car-main\examples\1_basic_move``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/cedd4eb2-3283-48ae-8851-c932eb2098ea/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Hier können Sie schnell das Board und den Port auswählen.
 
     .. image:: img/ar_board.png

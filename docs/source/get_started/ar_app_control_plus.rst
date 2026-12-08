@@ -43,10 +43,6 @@ Dieses Projekt integriert die Funktionen Linienverfolgung, Folgen und Vermeiden 
 
 #. Öffnen Sie die Datei ``18_app_control_plus.ino`` im Pfad ``zeus-car-main\examples\18_app_control_plus``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/b67e7245-369b-4218-b12c-d73f95ac3b22/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Nachdem der Code erfolgreich hochgeladen wurde, können Sie das ESP32-CAM einstecken und dann den Stromschalter auf EIN schieben, um das Zeus-Auto zu starten.
 
     .. image:: img/plug_esp32_cam.jpg

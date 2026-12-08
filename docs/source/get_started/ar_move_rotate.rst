@@ -27,10 +27,6 @@ In diesem Projekt kann das Zeus-Auto die Rotationsparameter erhöhen, sodass es 
 
 #. Öffnen Sie die Datei ``3_rotate_and_move.ino`` im Pfad ``zeus-car-main\examples\3_rotate_and_move``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/bf0dfe1b-18c1-4a45-bd38-a9a8e671d66a/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Nach erfolgreichem Hochladen des Codes, schieben Sie den Ein-/Ausschalter auf ON, um das Zeus-Auto zu starten. Das Zeus-Auto wird zuerst nach links und dann nach rechts drehen, um in seine Ausgangsposition zurückzukehren. Anschließend wird das Auto langsam in einem Bogen nach außen drehen, wobei der Drehwinkel stetig abnimmt, bis es sich schließlich von selbst dreht.
 
 **Wie funktioniert es?**

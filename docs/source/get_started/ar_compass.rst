@@ -31,10 +31,6 @@ Sie müssen ihm eine bestimmte Richtung vorgeben, und egal, wie Sie es drehen, e
 
 #. Öffnen Sie die Datei ``7_compass.ino`` im Pfad ``zeus-car-main\examples\7_compass``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/672af146-1b45-46f6-b1d9-8ad9ecdcf8c0/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Nach erfolgreichem Hochladen des Codes, schieben Sie den Ein-/Ausschalter auf ON, um das Zeus-Auto zu starten.
 
 #. Zuerst kalibrieren wir das qmc6310-Modul.

@@ -38,10 +38,6 @@ In diesem Projekt wird das Zeus-Auto automatisch vorwärts fahren. Zwei Hinderni
 
 #. Öffnen Sie die Datei ``11_obstacle_avoid.ino`` im Pfad ``zeus-car-main\examples\11_obstacle_avoid``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/520af1d6-4ef2-4804-a4a9-f6aa92985258/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Nach erfolgreichem Hochladen des Codes, schieben Sie den Ein-/Ausschalter auf ON, um das Zeus-Auto zu starten.
 
     * Das Zeus-Auto fährt vorwärts.

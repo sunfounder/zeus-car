@@ -29,10 +29,6 @@ In diesem Projekt lernen Sie, wie Sie das Omni Graustufen-Modul auf der Untersei
 
 #. Öffnen Sie die Datei ``13_hc165_and_grayscale.ino`` im Pfad ``zeus-car-main\examples\13_hc165_and_grayscale``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/1c34354c-dd61-4e86-9b99-eccc93e9293f/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Nach erfolgreichem Hochladen des Codes, schieben Sie den Ein-/Ausschalter auf ON, um das Zeus-Auto zu starten.
 
     .. note::

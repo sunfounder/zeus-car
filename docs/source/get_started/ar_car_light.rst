@@ -38,10 +38,6 @@ In diesem Projekt können Sie die RGB-Lichtleisten am Unterboden des Autos mit d
 
 #. Öffnen Sie die Datei ``6_car_light.ino`` im Pfad ``zeus-car-main\examples\6_car_light``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/79b6c0e5-a788-4d67-bb44-7e7122c521ab/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Nach erfolgreichem Hochladen des Codes, schieben Sie den Ein-/Ausschalter auf ON, um das Zeus-Auto zu starten.
 
 #. Nun können Sie die Zahlen 1 bis 9 auf der Fernbedienung verwenden, um das Auto in verschiedenen Farben leuchten zu lassen. Drücken Sie 0, um das Licht auszuschalten, und drücken Sie |ir_return|, damit das Auto einen Farbzyklus durchführt. Die Tasten 1 bis 9 entsprechen den Farben: Rot, Orange, Gelb, Grün, Türkis, Blau, Violett, Pink, Weiß. 

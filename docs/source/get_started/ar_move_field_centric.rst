@@ -27,10 +27,6 @@ Dieses Projekt baut auf dem vorherigen Projekt auf und kombiniert die Kompassfun
 
 #. Öffnen Sie die Datei ``8_move_field_centric.ino`` im Pfad ``zeus-car-main\examples\8_move_field_centric``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/a0ac96b3-47a9-4eab-8d8a-d1ca16c7fcda/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Nach erfolgreichem Hochladen des Codes, schieben Sie den Ein-/Ausschalter auf ON, um das Zeus-Auto zu starten.
 
 #. Verwenden Sie dann die Zahlen 1 ~ 9 auf der Fernbedienung, um das Auto in 8 Richtungen zu steuern. Nachdem Sie eine Taste gedrückt haben, wird das Zeus-Auto weiterfahren, bis Sie |ir_power| oder die Nummerntaste 5 drücken.

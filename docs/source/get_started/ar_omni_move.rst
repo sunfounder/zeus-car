@@ -30,10 +30,6 @@ Wenn Sie die Reibung am Boden und die strukturellen Toleranzen ignorieren, sollt
 
 #. Öffnen Sie die Datei ``2_omni_move.ino`` im Pfad ``zeus-car-main\examples\2_omni_move``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/2425f280-5bd4-4e49-bb2e-220d1f4f867b/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Wählen Sie das korrekte Board und den Port aus und klicken Sie dann auf den **Hochladen**-Button.
 
     .. note::
