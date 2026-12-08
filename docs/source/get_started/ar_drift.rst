@@ -30,10 +30,6 @@ Dans ce projet, vous apprendrez à faire drifter le Zeus Car.
 
 #. Ouvrez le fichier ``4_drift.ino`` sous le chemin ``zeus-car-main\examples\4_drift``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/9ca66dad-7258-4868-a8a4-3bd512bacd72/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Une fois le code téléversé avec succès, mettez l'interrupteur d’alimentation sur ON pour démarrer le Zeus Car.
 #. Le Zeus Car avancera pendant 0,5 seconde, puis effectuera un drift de 90 degrés vers la gauche, et ainsi de suite. Vous pouvez essayer de modifier la valeur 45 (rot) par une autre valeur ou un nombre négatif pour observer comment l’angle et la direction du drift changent.
 

@@ -38,10 +38,6 @@ Dans ce projet, le Zeus Car avancera automatiquement, et deux modules d’évite
 
 #. Ouvrez le fichier ``11_obstacle_avoid.ino`` sous le chemin ``zeus-car-main\examples\11_obstacle_avoid``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/520af1d6-4ef2-4804-a4a9-f6aa92985258/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Une fois le code téléversé avec succès, mettez l'interrupteur d’alimentation sur ON pour démarrer le Zeus Car.
 
     * Le Zeus Car avancera en ligne droite.

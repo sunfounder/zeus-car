@@ -38,10 +38,6 @@ Dans ce projet, vous pourrez utiliser la télécommande pour contrôler les band
 
 #. Ouvrez le fichier ``6_car_light.ino`` sous le chemin ``zeus-car-main\examples\6_car_light``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/79b6c0e5-a788-4d67-bb44-7e7122c521ab/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Une fois le code téléversé avec succès, mettez l'interrupteur d’alimentation sur ON pour démarrer le Zeus Car.
 
 #. Vous pouvez maintenant utiliser les touches numériques 1 à 9 de la télécommande pour allumer les lumières du véhicule en différentes couleurs. Appuyez sur 0 pour éteindre les lumières et sur |ir_return| pour activer un cycle de couleurs. Les touches 1 à 9 correspondent aux couleurs suivantes : rouge, orange, jaune, vert, cyan, bleu, violet, rose et blanc.

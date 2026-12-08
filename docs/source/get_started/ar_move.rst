@@ -41,10 +41,6 @@ Dans ce projet, vous apprendrez à faire se déplacer le Zeus Car dans toutes le
 
 #. Ouvrez le fichier ``1_basic_move.ino`` sous le chemin ``zeus-car-main\examples\1_basic_move``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/cedd4eb2-3283-48ae-8851-c932eb2098ea/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Vous pouvez rapidement sélectionner la carte et le port depuis cet emplacement.
 
     .. image:: img/ar_board.png

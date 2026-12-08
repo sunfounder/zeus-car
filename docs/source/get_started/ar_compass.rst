@@ -31,10 +31,6 @@ Dans ce projet, le Zeus Car se transformera en boussole. Vous devrez définir un
 
 #. Ouvrez le fichier ``7_compass.ino`` sous le chemin ``zeus-car-main\examples\7_compass``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/672af146-1b45-46f6-b1d9-8ad9ecdcf8c0/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Une fois le code téléversé avec succès, mettez l'interrupteur d’alimentation sur ON pour démarrer le Zeus Car.
 
 #. Commençons par calibrer le module qmc6310.

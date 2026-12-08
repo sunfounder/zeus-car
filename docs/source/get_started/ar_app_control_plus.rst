@@ -46,10 +46,6 @@ Ce projet intègre les fonctions de suivi de ligne, de suivi d’objet et d’é
 
 #. Ouvrez le fichier ``18_app_control_plus.ino`` sous le chemin ``zeus-car-main\examples\18_app_control_plus``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/b67e7245-369b-4218-b12c-d73f95ac3b22/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Une fois le code téléversé avec succès, rebranchez la ESP32-CAM, puis mettez l'interrupteur d’alimentation sur ON pour démarrer le Zeus Car.
 
     .. image:: img/plug_esp32_cam.jpg

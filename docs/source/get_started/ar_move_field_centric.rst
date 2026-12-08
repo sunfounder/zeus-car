@@ -29,10 +29,6 @@ Lorsque vous contrôlez le déplacement du Zeus Car avec la télécommande, s’
 
 #. Ouvrez le fichier ``8_move_field_centric.ino`` sous le chemin ``zeus-car-main\examples\8_move_field_centric``.
 
-    .. raw:: html
-
-        <iframe src=https://create.arduino.cc/editor/sunfounder01/a0ac96b3-47a9-4eab-8d8a-d1ca16c7fcda/preview?embed style="height:510px;width:100%;margin:10px 0" frameborder=0></iframe>
-
 #. Une fois le code téléversé avec succès, mettez l'interrupteur d’alimentation sur ON pour démarrer le Zeus Car.
 
 #. Utilisez ensuite les touches numérotées de 1 à 9 sur la télécommande pour diriger le véhicule dans 8 directions. Une fois une touche pressée, le Zeus Car continuera à avancer jusqu'à ce que vous appuyiez sur |ir_power| ou sur la touche 5.
