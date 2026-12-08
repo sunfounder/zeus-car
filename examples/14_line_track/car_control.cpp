@@ -130,7 +130,7 @@ void carMove(int16_t angle, int8_t power, int8_t rot, bool drift) {
   *              true, drift mode, the car body will return to square
   *              flase, drift mode, the car body will not return to square
   */
-void carMoveFieldCentric(int16_t angle, int8_t power, int16_t heading, bool drift) {
+void carMoveFieldCentric(int16_t angle, int8_t power, int16_t heading, bool drift, bool angFlag) {
   int16_t currentHeading = 0;
   int32_t error = 0;
   int32_t offset = 0;
@@ -155,7 +155,9 @@ void carMoveFieldCentric(int16_t angle, int8_t power, int16_t heading, bool drif
     _lastError = error;
   }
 
-  angle = angle - currentHeading + originHeading;
+  if (angFlag == false && (angle != 0 || drift == true)) {
+    angle = angle - currentHeading + originHeading;
+  }
   carMove(angle, power, rot, drift);
 
 }
